@@ -87,7 +87,8 @@ class View
                     [
                         'label'     => __('Void'),
                         'class'     => 'void',
-                        'onclick'   => "confirmSetLocation('{$message}', '{$view->getVoidUrl()}')",
+                        // VoidAction accepts only POST requests
+                        'onclick'   => "deleteConfirm('{$message}', '{$view->getVoidUrl()}', {data: {}})",
                     ]
                 );
             }

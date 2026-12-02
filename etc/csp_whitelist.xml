@@ -8,6 +8,7 @@
                 <value id="magento" type="host">https://magento.com</value>
                 <value id="safecharge-checkout-sdk" type="host">https://cdn.safecharge.com</value>
                 <value id="safecharge-checkout-sdk-tag" type="host">https://devmobile.sccdev-qa.com</value>
+                <value id="safecharge-checkout-sdk-srv-bsf" type="host">https://srv-bsf-devpppjs.gw-4u.com</value>
                 <value id="safecharge-int-checkout-sdk" type="host">https://cdn-int.safecharge.com</value>
                 <value id="gpay-script" type="host">https://pay.google.com</value>
             </values>
@@ -24,6 +25,7 @@
                 <value id="gpay-connect" type="host">https://pay.google.com</value>
                 <value id="connect-safecharge-checkout-sdk" type="host">https://cdn.safecharge.com</value>
                 <value id="connect-safecharge-checkout-sdk-tag" type="host">https://devmobile.sccdev-qa.com</value>
+                <value id="connect-safecharge-checkout-sdk-srv-bsf" type="host">https://srv-bsf-devpppjs.gw-4u.com</value>
                 <value id="connect-safecharge-int-checkout-sdk" type="host">https://cdn-int.safecharge.com</value>
             </values>
         </policy>
@@ -33,6 +35,7 @@
             	<value id="safecharge-int-checkout-sdk-img" type="host">https://cdn-int.safecharge.com</value>
                 <value id="safecharge-checkout-sdk-img" type="host">https://cdn.safecharge.com</value>
                 <value id="safecharge-checkout-sdk-img-tag" type="host">https://devmobile.sccdev-qa.com</value>
+                <value id="safecharge-checkout-sdk-img-srv-bsf" type="host">https://srv-bsf-devpppjs.gw-4u.com</value>
                 <value id="safecharge-ppp-img" type="host">https://secure.safecharge.com/</value>
                 <value id="safecharge-ppp-tag-img" type="host">https://srv-bsf-devppptag.gw-4u.com</value>
             </values>
@@ -44,6 +47,7 @@
             	<value id="safecharge-checkout-sdk-style-tag" type="host">https://devmobile.sccdev-qa.com</value>
             	<value id="google-fonts-style" type="host"> https://fonts.googleapis.com</value>
                 <value id="safecharge-ppp-tag-style" type="host">https://srv-bsf-devppptag.gw-4u.com</value>
+                <value id="safecharge-ppp-srv-bsf-style" type="host">https://srv-bsf-devpppjs.gw-4u.com</value>
             </values>
         </policy>
         

@@ -54,7 +54,7 @@ class OpenOrder extends Action
      * @param ReaderWriter                  $readerWriter
      * @param Cart                          $cart
      * @param Session                       $checkoutSession
-     * @param RequestFactory                $productFactory
+     * @param ProductFactory                $productFactory
      * @param ProductRepositoryInterface    $productRepository
      * @param HyvaCheckoutViewModel         $hyvaViewModel
      */
@@ -66,7 +66,7 @@ class OpenOrder extends Action
         ReaderWriter $readerWriter,
         Cart $cart,
         Session $checkoutSession,
-		RequestFactory $productFactory,
+		ProductFactory $productFactory,
 		ProductRepositoryInterface $productRepository,
 		HyvaCheckoutViewModel $hyvaViewModel
     ) {
