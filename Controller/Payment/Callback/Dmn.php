@@ -504,12 +504,14 @@ class Dmn extends Action implements CsrfAwareActionInterface
      */
     private function processAuthDmn($tries = 0)
     {
+        // error
         if ('auth' != strtolower($this->params['transactionType'])) {
             return;
         }
         
         $this->sc_transaction_type = NuveiPayment::SC_AUTH;
         
+        // Fraud check
         if ($this->fraudCheck()) {
             $this->sc_transaction_type = 'fraud';
 
@@ -531,7 +533,6 @@ class Dmn extends Action implements CsrfAwareActionInterface
                 'WARN'
             );
         }
-        // /Fraud check
         
         try {
             $this->orderPayment
@@ -1002,6 +1003,7 @@ class Dmn extends Action implements CsrfAwareActionInterface
     {
         $this->readerWriter->createLog('processDeclinedDmn()');
 		
+        // error
 		if (empty($this->order) 
 			|| !is_object($this->order) 
 			|| !method_exists($this->order, 'getInvoiceCollection')
@@ -1056,6 +1058,7 @@ class Dmn extends Action implements CsrfAwareActionInterface
             elseif ('Sale' == $this->params['transactionType']) {
                 $invCollection = $this->order->getInvoiceCollection();
 				
+                // error
 				if (!$invCollection) {
 					$this->readerWriter->createLog('Problem with $invCollection for Sale.');
 					return;
@@ -1063,6 +1066,7 @@ class Dmn extends Action implements CsrfAwareActionInterface
 				
                 $invoice = $invCollection->getFirstItem();
 				
+                // error
 				if (!$invoice || !$invoice->getId()) {
 					$this->readerWriter->createLog('Problem with $invoice or $invoice->getId() for Sale.');
 					return;

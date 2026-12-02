@@ -10,9 +10,20 @@
  */
 
 if (1 == $block->isProductWithPlan()) :
-    $isHyva = \Magento\Framework\App\ObjectManager::getInstance()
-        ->get(\Magento\Framework\Module\Manager::class)
-        ->isEnabled('Hyva_Theme');
+    // Check the active theme (and its parents), not just whether Hyva_Theme module is enabled.
+    $nuveiDesign = \Magento\Framework\App\ObjectManager::getInstance()
+        ->get(\Magento\Framework\View\DesignInterface::class);
+    $nuveiTheme  = $nuveiDesign->getDesignTheme();
+    $isHyva      = false;
+
+    while ($nuveiTheme) {
+        if (strpos((string) $nuveiTheme->getCode(), 'Hyva/') === 0) {
+            $isHyva = true;
+            break;
+        }
+
+        $nuveiTheme = $nuveiTheme->getParentTheme();
+    }
 
     $nuveiPlanTpl = $isHyva ? 'Nuvei_Checkout::product_plan_details_hyva.phtml'
         : 'Nuvei_Checkout::product_plan_details_luma.phtml';

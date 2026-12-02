@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hyva only: show the Nuvei plan details right under the payment plan dropdown -->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	  xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+	<body>
+		<move element="nuvei-plan-details"
+			  destination="product.info.form"
+			  after="product.info.options.configurable"/>
+	</body>
+</page>
