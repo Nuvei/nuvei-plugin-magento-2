@@ -488,7 +488,7 @@ class PaymentsPlans
                     $productIdToLoad = (int) $orderItem->getProductId();
                 }
 
-                $product   = $this->productFactory->create()->load($productIdToLoad);
+                $product   = $this->productRepository->getById($productIdToLoad);
                 $nuveiAttr = $product->getCustomAttribute($nuveiAttrName);
 
                 if (!is_object($nuveiAttr) || !$nuveiAttr->getValue()) {
