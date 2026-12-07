@@ -201,7 +201,7 @@ class AiPayLink implements AiPayLinkInterface
             if (0 == $addedItems) {
                 $msg = __('The items were not added to the Cart. Abord the Order process.');
 
-                $this->readerWriter->createLog($e, $msg, 'DEBUG');
+                $this->readerWriter->createLog('', $msg, 'DEBUG');
 
                 return [
                     'message'       => $msg,
